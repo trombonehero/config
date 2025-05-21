@@ -1,5 +1,7 @@
 # vim: ft=muttrc
 
+set beep              = no
+
 set copy              = no   # don't save sent messages: GMail does this
 set move              = no
 
