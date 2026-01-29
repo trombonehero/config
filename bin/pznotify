@@ -1,0 +1,12 @@
+#!/usr/bin/env fish
+
+set auth_url (echo $PIZAUTH_URL | sed 's/&/&amp;/g')
+
+if which zenity > /dev/null 2> /dev/null
+	zenity \
+		--warning \
+		--modal \
+		--timeout=30 \
+		--title='pizauth' \
+		--text="OAuth2 token expired for $PIZAUTH_ACCOUNT. <a href=\"$auth_url\">Re-authenticate?</a>"
+end
