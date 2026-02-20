@@ -1,6 +1,6 @@
 function cat
   if which bat > /dev/null
-    bat --paging=never $argv
+    bat --style=plain $argv
   else
     /bin/cat $argv
   end
