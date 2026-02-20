@@ -11,7 +11,7 @@ set colorcolumn=+1,+2
 set termguicolors
 
 " Use transparency when we can
-let g:neovide_transparency=0.9
+let g:neovide_opacity=0.9
 let g:transparency=0.9
 
 " Use the colour scheme's background colour
