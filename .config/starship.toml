@@ -6,7 +6,7 @@ $line_break$character"""
 
 right_format = "$time"
 
-palette = "gruvbox_light"
+palette = "gruvbox_dark"
 
 [palettes.gruvbox_dark]
 color_fg0 = '#fbf1c7'

@@ -14,6 +14,46 @@ require('mason-lspconfig').setup_handlers {
   end,
 }
 
+vim.lsp.config('pyright', {
+  settings = {
+    pyright = {
+      -- Excludes directories from scanning and diagnostic analysis
+      exclude = { "**/.venv", "**/__pycache__" },
+      venvPath = ".",
+      venv = ".venv",
+    },
+    python = {
+      analysis = {
+        -- Prevents Pyright from treating the venv folder as a source code directory
+        autoSearchPaths = true,
+        useLibraryCodeForTypes = true,
+      }
+    }
+  }
+})
+
+vim.lsp.config('pyright', {
+  init_options = {
+    settings = {
+      exclude = {
+        "~/.local/**",
+        "/opt/local/**",
+      }
+    }
+  }
+})
+
+vim.lsp.config('ruff', {
+  init_options = {
+    settings = {
+      exclude = {
+        "~/.local/**",
+        "/opt/local/**",
+      }
+    }
+  }
+})
+
 -- Set up RGB colourization
 require('colorizer').setup()
 
