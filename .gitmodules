@@ -13,3 +13,6 @@
 [submodule ".tmux/plugins/tpm"]
 	path = .tmux/plugins/tpm
 	url = https://github.com/tmux-plugins/tpm
+[submodule ".mutt/Neomutt-File-Picker"]
+	path = .mutt/Neomutt-File-Picker
+	url = https://github.com/anufrievroman/Neomutt-File-Picker

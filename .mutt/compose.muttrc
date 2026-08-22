@@ -9,6 +9,11 @@ set forward_format    = "Fwd: %s"
 
 set text_flowed
 
+# Use Yazi as an attachment file picker
+macro compose A "<shell-escape>bash $HOME/.mutt/Neomutt-File-Picker/filepicker<enter><enter-command>source $HOME/.mutt/tmpfile<enter><shell-escape>bash $HOME/.mutt/filepicker clean<enter>" "Attach with your file manager"
+
+macro attach S "<shell-escape>bash $HOME/.mutt/Neomutt-File-Picker/dirpicker<enter><enter-command>source $HOME/.mutt/tmpfile<enter>y<enter>" "Choose folder with Yazi"
+
 # Save myself from missing attachments
 set abort_noattach = ask-yes
 set abort_noattach_regex = "attach(ed|ments?)?"
