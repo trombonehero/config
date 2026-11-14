@@ -18,7 +18,7 @@ vim.lsp.config('pyright', {
   settings = {
     pyright = {
       -- Excludes directories from scanning and diagnostic analysis
-      exclude = { "**/.venv", "**/__pycache__" },
+      exclude = { "**/.venv", "**/__pycache__", "~/.local/**" },
       venvPath = ".",
       venv = ".venv",
     },
@@ -27,17 +27,6 @@ vim.lsp.config('pyright', {
         -- Prevents Pyright from treating the venv folder as a source code directory
         autoSearchPaths = true,
         useLibraryCodeForTypes = true,
-      }
-    }
-  }
-})
-
-vim.lsp.config('pyright', {
-  init_options = {
-    settings = {
-      exclude = {
-        "~/.local/**",
-        "/opt/local/**",
       }
     }
   }
