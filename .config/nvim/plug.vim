@@ -16,6 +16,11 @@ Plug 'ellisonleao/gruvbox.nvim'
 " Pretty presentation of diagnostics
 Plug 'folke/trouble.nvim'
 
+" Nice auto-completion via LSP
+Plug 'hrsh7th/nvim-cmp'
+Plug 'hrsh7th/cmp-nvim-lsp'
+Plug 'L3MON4D3/LuaSnip'
+
 " Outlining
 Plug 'hedyhli/outline.nvim'
 
