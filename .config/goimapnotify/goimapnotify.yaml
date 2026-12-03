@@ -1,0 +1,30 @@
+configurations:
+  -
+    host: imap.gmail.com
+    port: 993
+    tls: true
+    tlsOptions:
+      rejectUnauthorized: false
+
+    usernameCmd: "printenv OP_WORK_EMAIL_USERNAME"
+    passwordCmd: "printenv OP_WORK_EMAIL_PASSWORD"
+    boxes:
+      - 
+        mailbox: INBOX
+        onNewMail: "mbsync mun-quick"
+        onDeletedMail: "mbsync mun-quick"
+
+  -
+    host: imap.gmail.com
+    port: 993
+    tls: true
+    tlsOptions:
+      rejectUnauthorized: false
+
+    usernameCmd: "printenv OP_PERSONAL_EMAIL_USERNAME"
+    passwordCmd: "printenv OP_PERSONAL_EMAIL_PASSWORD"
+    boxes:
+      - 
+        mailbox: INBOX
+        onNewMail: "mbsync personal-quick"
+        onDeletedMail: "mbsync personal-quick"
