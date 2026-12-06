@@ -77,7 +77,7 @@ Plug 'nvim-lua/plenary.nvim'
 Plug 'nvim-lualine/lualine.nvim'
 
 " Fast fuzzy finder
-Plug 'nvim-telescope/telescope.nvim', { 'tag': '0.1.5' }
+Plug 'nvim-telescope/telescope.nvim'
 
 " Tree view plugin
 Plug 'nvim-tree/nvim-tree.lua'
