@@ -45,14 +45,6 @@ end
 
 require('mason').setup()
 require('mason-lspconfig').setup()
-require('mason-lspconfig').setup_handlers {
-  function (server_name) -- default handler
-    lspconfig[server_name].setup {
-      capabilities = lsp_capabilities,
-      on_attach = on_attach,
-    }
-  end,
-}
 
 vim.lsp.config('pyright', {
   settings = {
