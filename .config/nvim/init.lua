@@ -11,10 +11,11 @@ vim.opt.completeopt = {'menu', 'menuone', 'noselect'}
 local lsp_capabilities = vim.lsp.protocol.make_client_capabilities()
 lsp_capabilities = require("cmp_nvim_lsp").default_capabilities(lsp_capabilities)
 
-local lspconfig = require('lspconfig')
-lspconfig.ruff.setup({
-  settings = { args = { "--select", "ALL" } }
-})
+if vim.lsp.config.ruff.setup ~= nil then
+  vim.lsp.config.ruff.setup({
+    settings = { args = { "--select", "ALL" } }
+  })
+end
 
 local on_attach = function(_, bufnr)
   local nmap = function(keys, func, desc)
