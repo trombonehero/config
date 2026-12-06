@@ -101,7 +101,7 @@ Plug 'rhysd/vim-llvm'
 Plug 'rust-lang/rust.vim'
 
 " Other Rust tools
-Plug 'simrat39/rust-tools.nvim'
+Plug 'mrcjkb/rustaceanvim'
 
 " Git support
 Plug 'tpope/vim-fugitive'

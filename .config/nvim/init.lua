@@ -165,9 +165,6 @@ require("nvim-dap-virtual-text").setup({
   all_frames = true,
 })
 
--- Set up Rust tools
-require("rust-tools").setup()
-
 -- Telescope key bindings
 local telescope_builtins = require('telescope.builtin')
 vim.keymap.set('n', '<leader>f', function()
